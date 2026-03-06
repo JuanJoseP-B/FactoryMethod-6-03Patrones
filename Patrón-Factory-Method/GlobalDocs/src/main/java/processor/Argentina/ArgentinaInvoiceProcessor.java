@@ -1,0 +1,6 @@
+package com.globaldocs.processor.argentina;
+import com.globaldocs.model.Document;
+import com.globaldocs.processor.AbstractDocumentProcessor;
+public class ArgentinaInvoiceProcessor extends AbstractDocumentProcessor {
+    protected void processSpecificLogic(Document d) { System.out.println("[ARG] Validating AFIP CAE: " + d.getFile().getName()); }
+}
